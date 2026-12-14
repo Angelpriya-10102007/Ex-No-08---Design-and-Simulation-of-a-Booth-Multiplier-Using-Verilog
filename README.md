@@ -172,7 +172,7 @@ endmodule
 ![image](https://github.com/user-attachments/assets/742744b0-15e9-4c7c-8e0e-13a77f25673e)
 
 
-## Simulation Results
+## SIMULATION RESULTS
 
 <img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/d06e5c0c-0c02-41e4-95a6-5d691dfa1a1c" />
 
